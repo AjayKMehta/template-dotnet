@@ -41,7 +41,7 @@ jobs:
         if: env.CHECK_PERMISSIONS == '1'
       - id: check-duplicate-actions
         name: Check for duplicate actions
-        uses: fkirc/skip-duplicate-actions@v5.3.2
+        uses: fkirc/skip-duplicate-actions@v5.3.3
         with:
           cancel_others: true
           skip_after_successful_duplicate: true
@@ -168,7 +168,7 @@ jobs:
       - id: generate-report
         name: Generate codecoverage report
         if: env.ENABLED == '1'
-        uses: danielpalme/ReportGenerator-GitHub-Action@v5.5.12
+        uses: danielpalme/ReportGenerator-GitHub-Action@5.6.3
         with:
           reports: '**/TestResults/**/coverage.cobertura.xml'
           # yamllint disable-line
